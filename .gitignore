@@ -1,0 +1,3 @@
+venv/
+__pycache__/
+dwell_times.csv
